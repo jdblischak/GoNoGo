@@ -46,10 +46,7 @@ Normal1SampleGNG = function(n.t, mu.t, sd.t, hypothesis = "greater than", thresh
                             prior = "non-informative", mu0t, nu0t, kappa0t, var0t,
                             nsim = 10000, reps = 10000){
 
-  if (!requireNamespace("metRology", quietly = TRUE)){
-    warning("Please install package 'metRology'")
-    return("Please install package 'metRology' ")
-  }else{
+
     pp = rep(NA, nsim)
     valGo = rep(NA, nsim)
     valNoGo = rep(NA, nsim)
@@ -179,5 +176,4 @@ Normal1SampleGNG = function(n.t, mu.t, sd.t, hypothesis = "greater than", thresh
     }
 
     return(list(pos = pos, pp = pp))
-  }
 }

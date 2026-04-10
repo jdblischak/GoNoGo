@@ -55,12 +55,6 @@ Normal2SamplePP = function(n.t, mu.t, sd.t, n.c, mu.c, sd.c, measure,
                             mu0t, nu0t, kappa0t, var0t, mu0c, nu0c, kappa0c, var0c,
                            reps = 10000){
 
-  if (!requireNamespace("metRology", quietly = TRUE)){
-    warning("Please install package 'metRology'")
-    return("Please install package 'metRology' ")
-  }else{
-
-
     start.time = Sys.time()
 
     # Sample mean
@@ -207,5 +201,4 @@ Normal2SamplePP = function(n.t, mu.t, sd.t, n.c, mu.c, sd.c, measure,
     }
 
     return(pp = pp)
-  }
 }

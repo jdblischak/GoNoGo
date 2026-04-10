@@ -45,10 +45,6 @@ Normal1SamplePP = function(n.t, mu.t, sd.t, hypothesis = "greater than", thresho
                             prior = "non-informative", mu0t, nu0t, kappa0t, var0t,
                             reps = 10000){
 
-  if (!requireNamespace("metRology", quietly = TRUE)){
-    warning("Please install package 'metRology'")
-    return("Please install package 'metRology' ")
-  }else{
     start.time = Sys.time()
 
     # Sample mean
@@ -154,5 +150,4 @@ Normal1SamplePP = function(n.t, mu.t, sd.t, hypothesis = "greater than", thresho
     }
 
     return(pp)
-  }
 }

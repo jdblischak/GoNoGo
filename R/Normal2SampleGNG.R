@@ -56,10 +56,6 @@ Normal2SampleGNG = function(n.t, mu.t, sd.t, n.c, mu.c, sd.c, measure,
                                 mu0t, nu0t, kappa0t, var0t, mu0c, nu0c, kappa0c, var0c,
                                 nsim = 10000, reps = 10000){
 
-  if (!requireNamespace("metRology", quietly = TRUE)){
-    warning("Please install package 'metRology'")
-    return("Please install package 'metRology' ")
-  }else{
     pp = rep(NA, nsim)
     valGo = rep(NA, nsim)
     valNoGo = rep(NA, nsim)
@@ -231,5 +227,4 @@ Normal2SampleGNG = function(n.t, mu.t, sd.t, n.c, mu.c, sd.c, measure,
     }
 
     return(list(pos = pos, pp = pp))
-  }
 }
